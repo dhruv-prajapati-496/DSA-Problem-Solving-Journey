@@ -32,7 +32,7 @@ class List{
     }
 
     void push_back(int val){            //O(1)
-        Node* newNode = new Node(val);
+        Node* newNode = new Node(val); 
         if(head == NULL){
             head = tail = newNode;
             return;
